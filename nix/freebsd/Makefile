@@ -2,7 +2,7 @@
 
 MAINUSER = ulises
 EC2_USER = ec2-user
-SKLFILES = . -type f -not -name Makefile -not -name Jailfile -not -name freebsd-ami -not -name . | sed -E 's@^./@@'
+SKLFILES = . -type f -not -name Makefile -not -name Cagefile -not -name freebsd-ami -not -name . | sed -E 's@^./@@'
 
 .SILENT: task-list deployment
 
